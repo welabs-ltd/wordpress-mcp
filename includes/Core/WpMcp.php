@@ -17,6 +17,9 @@ use Automattic\WordpressMcp\Tools\McpSettingsTools;
 use Automattic\WordpressMcp\Tools\McpMediaTools;
 use Automattic\WordpressMcp\Tools\McpDebugLogTools;
 use Automattic\WordpressMcp\Tools\McpDokanSettings;
+use Automattic\WordpressMcp\Tools\McpHookDebugger;
+use Automattic\WordpressMcp\Tools\McpWpOptionsSearch;
+use Automattic\WordpressMcp\Tools\McpUserMetaSearch;
 use Automattic\WordpressMcp\Prompts\McpGetSiteInfo as McpGetSiteInfoPrompt;
 use Automattic\WordpressMcp\Prompts\McpAnalyzeSales;
 use Automattic\WordpressMcp\Resources\McpPluginInfoResource;
@@ -197,6 +200,9 @@ class WpMcp {
 		new McpRestApiCrud();
 		new McpDebugLogTools();
 		new McpDokanSettings();
+		new McpHookDebugger();
+		new McpWpOptionsSearch();
+		new McpUserMetaSearch();
 	}
 
 	/**
